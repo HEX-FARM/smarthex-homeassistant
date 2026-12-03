@@ -1,0 +1,113 @@
+{
+ "build": "1795948478",
+ "climate": {
+  "ok": true,
+  "port": "J3",
+  "rh": 48.8,
+  "t": 16.4,
+  "vpd": 0.95
+ },
+ "fw": "0.2.0-dev-rs",
+ "host": "hex.local",
+ "id": "A1B2C3",
+ "ip": "192.0.2.10",
+ "mac": "AA:BB:CC:00:11:22",
+ "mode": "run",
+ "model": "hub-rev1",
+ "ota": "bestätigt",
+ "ports": [
+  {
+   "mod": "none",
+   "name": "J2"
+  },
+  {
+   "addr": "0x44",
+   "mod": "sht4x",
+   "name": "J3"
+  },
+  {
+   "addr": "0x2A",
+   "mod": "fdc2214",
+   "name": "J4"
+  },
+  {
+   "mod": "none",
+   "name": "J5"
+  }
+ ],
+ "project": "SmartHex",
+ "rssi": -81,
+ "slot": "app0",
+ "soil": [
+  {
+   "cal": 2,
+   "clk": "ext",
+   "ok": true,
+   "port": "J4",
+   "wetH": 0.0,
+   "z": [
+    {
+     "aw": 1,
+     "c": 298.6,
+     "drv": 21,
+     "f": 2.1709,
+     "lock": 0,
+     "n": 30,
+     "pct": 78.5,
+     "sd": 0.006,
+     "wd": 0
+    },
+    {
+     "aw": 1,
+     "c": 191.97,
+     "drv": 21,
+     "f": 2.7075,
+     "lock": 0,
+     "n": 30,
+     "pct": 100.0,
+     "sd": 0.004,
+     "wd": 0
+    },
+    {
+     "aw": 1,
+     "c": 87.15,
+     "drv": 21,
+     "f": 4.0184,
+     "lock": 0,
+     "n": 30,
+     "pct": 83.1,
+     "sd": 0.006,
+     "wd": 0
+    }
+   ]
+  }
+ ],
+ "soilTh": {
+  "dry": 30.0,
+  "lvl": 50.0,
+  "wet": 85.0
+ },
+ "state": "cold",
+ "uptime": 10309,
+ "wifi": {
+  "channel": 11,
+  "disc": 0,
+  "fdc_conflict_mhz": null,
+  "last_reason": 0,
+  "proto": "bgn",
+  "rst": "ABSTURZ (Panic)",
+  "rst_prev": "Einschalten",
+  "tx_actual_dbm": 13.0,
+  "tx_bad_dbm": null,
+  "tx_dbm": 13.0
+ },
+ "heap": {
+  "free": 118000,
+  "min": 61000,
+  "big": 57000
+ },
+ "crash": {
+  "panic": null,
+  "dump": null
+ }
+}

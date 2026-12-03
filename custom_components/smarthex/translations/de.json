@@ -1,0 +1,95 @@
+{
+  "config": {
+    "flow_title": "{name}",
+    "step": {
+      "user": {
+        "title": "SmartHex-Hub hinzufügen",
+        "description": "IP-Adresse oder Hostname des Hubs (z. B. hex.local). Normalerweise findet Home Assistant den Hub von selbst.",
+        "data": {
+          "host": "Host"
+        },
+        "data_description": {
+          "host": "Steht in der Web-Seite des Hubs unter „IP“."
+        }
+      },
+      "zeroconf_confirm": {
+        "title": "SmartHex-Hub gefunden",
+        "description": "{name} ({host}) zu Home Assistant hinzufügen?"
+      }
+    },
+    "error": {
+      "cannot_connect": "Hub nicht erreichbar – Adresse und WLAN prüfen."
+    },
+    "abort": {
+      "already_configured": "Dieser Hub ist schon eingerichtet.",
+      "cannot_connect": "Hub nicht erreichbar.",
+      "not_smarthex": "Kein SmartHex-Hub."
+    }
+  },
+  "entity": {
+    "sensor": {
+      "vpd": {
+        "name": "VPD"
+      },
+      "plant_state": {
+        "name": "Pflanzenzustand",
+        "state": {
+          "ok": "Alles gut",
+          "thirsty": "Durstig – gießen",
+          "soggy": "Staunässe",
+          "hot": "Zu warm",
+          "cold": "Zu kalt",
+          "dryair": "Luft zu trocken",
+          "humid": "Luft zu feucht",
+          "calib": "Sonde kalibrieren",
+          "nosensor": "Kein Sensor"
+        }
+      },
+      "reset_reason": {
+        "name": "Grund des letzten Neustarts"
+      },
+      "last_crash": {
+        "name": "Letzter Absturz"
+      },
+      "heap_free": {
+        "name": "Freier Speicher"
+      },
+      "heap_min": {
+        "name": "Freier Speicher (Minimum)"
+      },
+      "last_boot": {
+        "name": "Letzter Neustart"
+      },
+      "calibration": {
+        "name": "Kalibrierung {port}",
+        "state": {
+          "none": "Nicht kalibriert",
+          "dry": "Nur trocken",
+          "wet": "Nur nass (Wasser = 100 %)",
+          "full": "Trocken und nass"
+        }
+      },
+      "wet_duration": {
+        "name": "Nass seit ({port})"
+      },
+      "soil_top": {
+        "name": "Boden {port} oben"
+      },
+      "capacitance_top": {
+        "name": "Kapazität {port} oben"
+      },
+      "soil_middle": {
+        "name": "Boden {port} Mitte"
+      },
+      "capacitance_middle": {
+        "name": "Kapazität {port} Mitte"
+      },
+      "soil_bottom": {
+        "name": "Boden {port} unten"
+      },
+      "capacitance_bottom": {
+        "name": "Kapazität {port} unten"
+      }
+    }
+  }
+}

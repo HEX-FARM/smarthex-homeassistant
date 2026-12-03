@@ -1,0 +1,95 @@
+{
+  "config": {
+    "flow_title": "{name}",
+    "step": {
+      "user": {
+        "title": "Add SmartHex hub",
+        "description": "IP address or hostname of the hub (e.g. hex.local). Usually Home Assistant finds the hub on its own.",
+        "data": {
+          "host": "Host"
+        },
+        "data_description": {
+          "host": "Shown on the hub's web page under \"IP\"."
+        }
+      },
+      "zeroconf_confirm": {
+        "title": "SmartHex hub found",
+        "description": "Add {name} ({host}) to Home Assistant?"
+      }
+    },
+    "error": {
+      "cannot_connect": "Cannot reach the hub – check address and Wi-Fi."
+    },
+    "abort": {
+      "already_configured": "This hub is already configured.",
+      "cannot_connect": "Cannot reach the hub.",
+      "not_smarthex": "Not a SmartHex hub."
+    }
+  },
+  "entity": {
+    "sensor": {
+      "vpd": {
+        "name": "VPD"
+      },
+      "plant_state": {
+        "name": "Plant state",
+        "state": {
+          "ok": "All good",
+          "thirsty": "Thirsty – water now",
+          "soggy": "Waterlogged",
+          "hot": "Too hot",
+          "cold": "Too cold",
+          "dryair": "Air too dry",
+          "humid": "Air too humid",
+          "calib": "Calibrate probe",
+          "nosensor": "No sensor"
+        }
+      },
+      "reset_reason": {
+        "name": "Last restart reason"
+      },
+      "last_crash": {
+        "name": "Last crash"
+      },
+      "heap_free": {
+        "name": "Free memory"
+      },
+      "heap_min": {
+        "name": "Free memory (minimum)"
+      },
+      "last_boot": {
+        "name": "Last restart"
+      },
+      "calibration": {
+        "name": "Calibration {port}",
+        "state": {
+          "none": "Not calibrated",
+          "dry": "Dry only",
+          "wet": "Wet only (water = 100 %)",
+          "full": "Dry and wet"
+        }
+      },
+      "wet_duration": {
+        "name": "Wet for ({port})"
+      },
+      "soil_top": {
+        "name": "Soil {port} top"
+      },
+      "capacitance_top": {
+        "name": "Capacitance {port} top"
+      },
+      "soil_middle": {
+        "name": "Soil {port} middle"
+      },
+      "capacitance_middle": {
+        "name": "Capacitance {port} middle"
+      },
+      "soil_bottom": {
+        "name": "Soil {port} bottom"
+      },
+      "capacitance_bottom": {
+        "name": "Capacitance {port} bottom"
+      }
+    }
+  }
+}
